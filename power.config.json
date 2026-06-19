@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "appId": null,
+  "appDisplayName": "申請アプリデモ",
+  "region": "prod",
+  "environmentId": "7871a590-605b-47a9-92f3-92dc3fce7c45",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {
+    "b05cb458-96a3-487d-b36b-d3a2494d8e33": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_office365users",
+      "displayName": "Office 365 Users",
+      "dataSources": [
+        "office365users"
+      ],
+      "dataSets": {}
+    },
+    "766cbca7-9deb-41da-9faf-47302dc4522b": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+      "displayName": "SharePoint",
+      "dataSources": [
+        "applicationlist",
+        "approvalhistory"
+      ],
+      "dataSets": {
+        "https://hearbest.sharepoint.com/sites/ResourceManagement": {
+          "dataSources": {
+            "applicationlist": {
+              "tableName": "ApplicationList"
+            },
+            "approvalhistory": {
+              "tableName": "ApprovalHistory"
+            }
+          }
+        }
+      }
+    }
+  },
+  "databaseReferences": {}
+}
