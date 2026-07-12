@@ -110,9 +110,9 @@ export interface ApplicationListRead extends ApplicationListBase {
 }
 
 export interface ApplicationListWrite extends ApplicationListBase {
-  field_2?: string;
-  field_11?: string;
-  field_15?: string;
+  field_2?: object;
+  field_11?: object;
+  field_15?: object;
   Author?: AuthorValue;
   Editor?: EditorValue;
 }
